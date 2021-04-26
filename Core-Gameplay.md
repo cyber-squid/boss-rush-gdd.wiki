@@ -42,9 +42,9 @@ The boss propels forward, accelerating to max speed in about half a second, movi
 
 **Jump**
 
-The boss launches into the air, flying upward, stalling in the air for a moment and landing. The jump has three sections: ascent, force-cancelling (where gravity and the boss' velocity equal out), and descent. The full jump should be punchy and effective, but have a noticeable weight to it, and last no more than 2 total seconds, with the full jump arc reaching 3 times the boss' height. 
+The boss launches into the air, flying upward, stalling in the air for a moment and landing. The jump has three sections: ascent, equilibrium (where gravity and the boss' velocity equal out), and descent. The full jump should be punchy and effective, but have a noticeable weight to it, and last no more than 2 total seconds, with the full jump arc reaching 3 times the boss' height. 
 
-The longer the jump button is held the longer the boss remains in the air; letting go of the button before the boss reaches max jump arc will cause the boss to begin descent prematurely. If the button is held for the max possible duration of the jump the longest part of the jump is the force-cancelling, otherwise the longest part is the ascent. It's important the length, [physics](#physics-&-game-feel) and animation of the jump convey the weight of the player, especially considering the genre and theme. 
+The longer the jump button is held the longer the boss remains in the air; letting go of the button before the boss reaches max jump arc will cause the boss to begin descent prematurely. If the button is held for the max possible duration of the jump the longest part of the jump is the equilibrium, otherwise the longest part is the ascent. It's important the length, [physics](#physics-&-game-feel) and animation of the jump convey the weight of the player, especially considering the genre and theme. 
 
 An illustration of the boss' jump:
 
