@@ -7,7 +7,7 @@ This is the main page of the game design document of _Boss Rush!_ You can naviga
 ----
 | Topics        |               |
 |:-------------:|:-------------:|
-| [Game Description & Marketing](a)   | [Story and Aesthetics](e) |
+| [Game Description & Marketing][page 1]   | [Story and Aesthetics](e) |
 | [Core Gameplay](b)                  | [Levels and Game Progression](f) |
 | [Minions](c)                        | [Boss Battles](g)     |
 | [Collectibles & Powerups](d)        | [Concept Art](h)      |
@@ -23,3 +23,6 @@ _Boss Rush!_ is the title of the game I've conceptualised, for my course in anal
 ### "Is this game in production?"
 No, it is not. At the moment it's just a concept. :)
 [Check here for more info.](https://app.hacknplan.com/p/145125/gamemodel?nodeId=4&nodeTabId=basicinfo)
+
+
+[page 1]: https://github.com/cyber-squid/boss-rush-gdd/wiki/Game-Description-&-Marketing
