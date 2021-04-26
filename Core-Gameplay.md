@@ -27,21 +27,21 @@
 Being a 2D platformer, the game follows the same basic control scheme of its genre and the same philosophies in designing player movement, though adjusted to the game's theming. The game features one main playable character and multiple side characters with similar control schemes. The specifics to the boss's (the main character's) physics and moveset can be found below, the minions (the side characters) are elaborated on in the [Minions][Minions page] section.
 
 Below follow the boss' controls. All minions retain the Move and Jump features, information on each minion's individual abilities and controls can be found on the [Minions][Minions page] page.
-#### **Basic Controls**
+### **Basic Controls**
 - [Move](#Move)
 - [Jump](#Jump): Launches the boss up, then falls back to the ground in about ~2 seconds.
 - Dash:
 - Fire Breath:
 
-#### **Abilities / Unlockable Controls**
+### **Abilities / Unlockable Controls**
 - Stomp:
 - 
 
-##### **Move**
+#### **Move**
 
 The boss walks forward, accelerating to max speed in about a half-second, moving in the direction of the corresponding key held [WASD / arrow keys]. Releasing the button, the boss comes to a stop almost immediately. The left (A) and right (D) keys move the boss left and right, respectively. He has a bit of momentum, enough to make a difference between a standing jump and a running jump, but also retains speed when changing direction, to keep a tight, platforming flow to the game.
 
-##### **Jump**
+#### **Jump**
 
 The boss launches into the air, flying upward, stalling in the air for a moment and landing. The jump has three sections: ascent, equilibrium (where gravity and the boss' velocity equal out), and descent. The full jump should be punchy and effective, but have a noticeable weight to it, and last no more than 2 total seconds, with the full jump arc reaching 3 times the boss' height. 
 
@@ -51,7 +51,7 @@ An illustration of the boss' jump:
 
 -
 
-#### **Physics & Game Feel**
+### **Physics & Game Feel**
 The controls of the game, being a platformer, are a key part of the game's overall feel. Its essential the game conveys the sense of playing as a large, heavy and powerful character, without going overboard and having sluggish-feeling controls or movement. Striking a balance in this aspect is crucial. Physics surrounding the boss should be somewhat heavier than the average platformer, and minions will emphasize this aspect as their physics more closely correlates with average platforming speed and physics. However, the difference should not be so exaggerated that the player consciously takes notice of the difference - this will break immersion. Rather, the difference should be subtle enough to communicate a difference with movement alone, without impacting the game flow to the length of feeling like a liability rather than a natural dynamic between the boss and minions. 
 
 Most minions will have the same jump speed, slightly altered jump heights, and slightly altered movement physics (different speed buildups and stopping speeds).
