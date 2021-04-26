@@ -1,9 +1,9 @@
 ---
 #### **General overview of the game. Topics include:**
 
-- [Title and Genre](https://github.com/cyber-squid/boss-rush-gdd/wiki/Game-Description-&-Marketing#title-and-genre)
+- [Title and Genre](#title-and-genre)
 - [High Concept](#high-concept)
-- [Notable / Unique Features](c)
+- [Notable / Unique Features](#notable-unique-features)
 - [Blurb](d)
 --- 
 
