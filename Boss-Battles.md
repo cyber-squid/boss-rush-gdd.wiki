@@ -1,8 +1,8 @@
 ---
 ### **Details on boss battles and mechanics. Topics include:**
 
-- ["Tables Have Turned" Theme](a)
-- [Boss Battle & Gameplay Progression](b)
+- ["Tables Have Turned" Theme](#"Tables-Have-Turned"-Theme)
+- [Boss Battle & Gameplay Progression](#Boss-Battle--Gameplay-Progression)
 
 ###### **See the [Core Gameplay](https://github.com/cyber-squid/boss-rush-gdd/wiki/Core-Gameplay) section for more details on gameplay.**
 
