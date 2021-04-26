@@ -19,20 +19,20 @@
 
 --- 
 
-### General
+## General
 
 -
 
-### Movement, Controls and Physics
+## Movement, Controls and Physics
 In terms of physics the boss controls somewhat slower and heavier than the average platforming character - enough to be noticeable, but not a nuisance to the player. He has a bit of momentum, enough to make a difference between a standing jump and a running jump, but also has a 
 
-##### **Basic Controls**
+#### **Basic Controls**
 - [Move](Move)
 - [Jump](Jump): Launches the boss up, then falls back to the ground in about ~2 seconds.
 - Dash:
 - Fire Breath:
 
-##### **Abilities / Unlockable Controls**
+#### **Abilities / Unlockable Controls**
 - Stomp:
 - 
 
@@ -50,24 +50,24 @@ An illustration of the boss' jump:
 
 -
 
-##### **Physics & Game Feel**
+#### **Physics & Game Feel**
 The controls of the game, being a platformer, are a key part of the game's overall feel. Making sure the 
 
 -
 
-### Game Flow
+## Game Flow
 
 -
 
-### What Do Minions and Powerups Do?
+## What Do Minions and Powerups Do?
 
 -
 
-### Interacting With the Hero
+## Interacting With the Hero
 
 -
 
-### Boss Lair
+## Boss Lair
 
 -
 
