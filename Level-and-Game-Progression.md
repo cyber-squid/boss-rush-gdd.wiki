@@ -8,7 +8,7 @@
 - [Level Obstacles and Elements](c)
 - [Using and Visiting the Lair](d)
 
-**This section covers level design. See the [Core Gameplay](Core Gameplay) section for details on gameplay within levels themselves.**
+**This section covers level design. See the [Core Gameplay](https://github.com/cyber-squid/boss-rush-gdd/wiki/Core-Gameplay) section for details on gameplay within levels themselves.**
 
 --- 
 -
