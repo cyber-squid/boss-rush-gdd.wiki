@@ -1,5 +1,5 @@
 ---
-#### **Details on boss battles and mechanics. Topics include:**
+### **Details on boss battles and mechanics. Topics include:**
 
 - ["Tables Have Turned" Theme](a)
 - [Boss Battle & Gameplay Progression](b)
