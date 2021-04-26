@@ -9,6 +9,8 @@
 
 **Each section also includes subsections for particular topics. Check the relevant section to find links to subsections.**
 
+**[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
+
 --- 
 -
 ## Menu / UI / Logos
@@ -39,3 +41,5 @@
 ## Miscellaneous
 
 -
+
+**[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
