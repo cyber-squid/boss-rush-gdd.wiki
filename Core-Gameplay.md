@@ -14,6 +14,9 @@
 
 **See the [Level and Game Progression](https://github.com/cyber-squid/boss-rush-gdd/wiki/Level-and-Game-Progression) section for more info on levels and related systems, and aspects of the boss lair.**
 
+**[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
+
+
 --- 
 
 ### General
@@ -61,3 +64,5 @@ The controls of the game, being a platformer, are a key part of the game's overa
 ### Boss Lair
 
 -
+
+**[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
