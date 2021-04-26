@@ -17,7 +17,7 @@
 
 ## Characters
 **Main Characters**
-![Main character rough sketches](https://drive.google.com/file/d/1tetEJpW6nFY79HAMs3TuAm4JmoIKidSR/view?usp=sharing)
+![Main character rough sketches](https://i.imgur.com/k3lJdQf.jpg)
 
 **Minions**
 ![Minion sketches](https://dochub.com/s-albreiki-nix34d/P0B76b3K6NGWOlAKn2y1Gg/bossrushmcconcepts-jpg)
