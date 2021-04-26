@@ -1,6 +1,6 @@
 ---
 ### **This section details all minions, their abilities, strengths, weaknesses and uses, along with designs and details on controls.**
--
+
 ### **Topics include:**
 
 - [Overview](https://www.example.com)
