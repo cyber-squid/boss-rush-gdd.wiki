@@ -5,12 +5,12 @@ This is the main page of the game design document of _Boss Rush!_ You can naviga
 
 ### Table of Contents
 ----
-| Topics        |      |               |
-|:-------------:| ---- |:-------------:|
-| [Game Description & Marketing](a)   |   | [Story and Aesthetics](e) |
-| [Core Gameplay](b)                  |   | [Levels and Game Progression](f) |
-| [Minions](c)                        |   | [Boss Battles](g)     |
-| [Collectibles & Powerups](d)        |   | [Concept Art](h)      |
+| Topics        |               |
+|:-------------:|:-------------:|
+| [Game Description & Marketing](a)   | [Story and Aesthetics](e) |
+| [Core Gameplay](b)                  | [Levels and Game Progression](f) |
+| [Minions](c)                        | [Boss Battles](g)     |
+| [Collectibles & Powerups](d)        | [Concept Art](h)      |
 
 ----
 
