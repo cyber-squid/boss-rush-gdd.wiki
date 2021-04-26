@@ -8,7 +8,7 @@
 - [All Powerups and Their Obtain Conditions](c)
 - [All Collectibles and Where to Find Them](d)
 
-**This section specifically covers how powerups factor in to gameplay. See the [Core Gameplay](Core Gameplay) section for more details on gameplay in general.**
+**This section specifically covers how powerups factor in to gameplay. See the [Core Gameplay](https://github.com/cyber-squid/boss-rush-gdd/wiki/Core-Gameplay) section for more details on gameplay in general.**
 
 **[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
 
