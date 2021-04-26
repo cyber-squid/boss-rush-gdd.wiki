@@ -10,9 +10,9 @@
 - [Interacting With the Hero](#interacting-with-the-hero)
 - [Boss Lair](#boss-lair)
 
-**See the [Minions](Minions) section for further details on each minion and their abilities.**
+###### **See the [Minions](Minions) section for further details on each minion and their abilities.**
 
-**See the [Level and Game Progression](https://github.com/cyber-squid/boss-rush-gdd/wiki/Level-and-Game-Progression) section for more info on levels and related systems, and aspects of the boss lair.**
+###### **See the [Level and Game Progression](https://github.com/cyber-squid/boss-rush-gdd/wiki/Level-and-Game-Progression) section for more info on levels and related systems, and aspects of the boss lair.**
 
 **[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
 
