@@ -1,6 +1,6 @@
 ---
 ### **Everything to do with the moment-to-moment gameplay, main gameplay loop and player interaction with major mechanics.**
--
+.
 ### **Topics include:**
 
 - [General](#general)
