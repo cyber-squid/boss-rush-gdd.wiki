@@ -1,5 +1,5 @@
 ---
-#### **This section details each collectible and powerup, their use / purpose, and placement / how to obtain them.**
+### **This section details each collectible and powerup, their use / purpose, and placement / how to obtain them.**
 -
 **Topics include:**
 
