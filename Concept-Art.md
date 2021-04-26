@@ -5,7 +5,7 @@
 - [Menu / UI / Logos](#menu--ui--logos)
 - [Characters](#characters)
 - [Levels / World Design](#Levels--World-Design)
-- [Miscellaneous](d)
+- [Miscellaneous](#Miscellaneous)
 
 **Each section also includes subsections for particular topics. Check the relevant section to find links to subsections.**
 
