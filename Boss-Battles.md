@@ -9,10 +9,10 @@
 --- 
 -
 
-### "Tables Have Turned" Theme
+## "Tables Have Turned" Theme
 
 -
 
-### Boss Battle & Gameplay Progression
+## Boss Battle & Gameplay Progression
 
 -
