@@ -10,4 +10,21 @@
 
 **This section specifically covers how powerups factor in to gameplay. See the [Core Gameplay](Core Gameplay) section for more details on gameplay in general.**
 
---- 
+---
+-
+
+### How Powerups Function
+
+-
+
+### What Are Collectibles?
+
+-
+
+### All Powerups and Their Obtain Conditions
+
+-
+
+### All Collectibles and Where to Find Them
+
+-
