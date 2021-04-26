@@ -8,7 +8,7 @@ This is the main page of the game design document of _Boss Rush!_ You can naviga
 | Topics        |               |
 |:-------------:|:-------------:|
 | [Game Description & Marketing][page 1]   | [Story and Aesthetics](e) |
-| [Core Gameplay](b)                  | [Levels and Game Progression](f) |
+| [Core Gameplay][page 2]                  | [Levels and Game Progression](f) |
 | [Minions](c)                        | [Boss Battles](g)     |
 | [Collectibles & Powerups](d)        | [Concept Art](h)      |
 
@@ -26,3 +26,4 @@ No, it is not. At the moment it's just a concept. :)
 
 
 [page 1]: https://github.com/cyber-squid/boss-rush-gdd/wiki/Game-Description-&-Marketing
+[page 2]: https://github.com/cyber-squid/boss-rush-gdd/wiki/Core-Gameplay
