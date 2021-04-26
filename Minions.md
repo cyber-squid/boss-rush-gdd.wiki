@@ -8,8 +8,12 @@
 - [minB](c)
 - [minC](d)
 
-**For more general info on gameplay, see the [Core Gameplay](https://github.com/cyber-squid/boss-rush-gdd/wiki/Core-Gameplay) section.**
+###### **This section covers minions in specific. For more general info on gameplay, see the [Core Gameplay](https://github.com/cyber-squid/boss-rush-gdd/wiki/Core-Gameplay) section.**
 
 --- 
 -
 ## Overview
+
+-
+
+**[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
