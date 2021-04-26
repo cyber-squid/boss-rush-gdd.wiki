@@ -1,7 +1,7 @@
 ---
 #### **General overview of the game. Topics include:**
 
-- [Title and Genre](title-and-genre)
+- [Title and Genre](https://github.com/cyber-squid/boss-rush-gdd/wiki/Game-Description-&-Marketing#title-and-genre)
 - [High Concept](high-concept)
 - [Notable / Unique Features](c)
 - [Blurb](d)
@@ -9,6 +9,7 @@
 
 ### Title and Genre
 _Boss Rush!_ is a 2D action-platformer with adventure and puzzle elements, which plays with the conventions of the platformer genre, and bases itself off the concept of switching the player role from the traditional smaller protagonist to the larger, more powerful antagonist. Being that this is an inversion of the traditional dynamic between the player's role and the final boss (the ultimate obstacle of most platformers), the game bills itself on "playing as the final boss", and themes itself round this aspect. 
+
 The game's action elements include side characters which the player can switch control with mid-level, along with various character upgrades the player can find over the course of the game which provide new skills and mechanics to the player. Story and tone also play a minor but not unimportant role in the game, with themes of perspective and morality delivered in a lighthearted tone.
 
 -
@@ -24,9 +25,9 @@ A 2D platformer where you [play as the "final boss"](z), the storyline's antagon
 - switch between the boss and their minions, smaller extra playable characters, mid-level
 - levels are different depending on whether the hero is present in them
 - Zelda-style upgrading and discovering new abilities to traverse levels
-[test](#test)
 -
 
 ### Blurb
 what would be the hypothetical description on the front of the game's steam page.
+
 _Play as the final boss in this action-packed platformer where the roles are reversed! Traverse levels and command your minions, intercept the hero mid-level, and become the most fearsome, vicious villain in the land!_
