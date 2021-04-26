@@ -4,7 +4,7 @@
 - [Title and Genre](#title-and-genre)
 - [High Concept](#high-concept)
 - [Notable / Unique Features](#notable--unique-features)
-- [Blurb](d)
+- [Blurb](#blurb)
 --- 
 
 ### Title and Genre
