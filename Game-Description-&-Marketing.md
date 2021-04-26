@@ -1,5 +1,7 @@
 ---
-#### **General overview of the game. Topics include:**
+### **General overview of the game, and description of its genre, features, and its platform and target market.**
+
+### **Topics include:**
 
 - [Title and Genre](#title-and-genre)
 - [High Concept](#high-concept)
