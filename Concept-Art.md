@@ -2,7 +2,7 @@
 ### **This section is dedicated to compiling all concept art and designs made specifically for the game.**
 ### **This includes:**
 
-- [Menu / UI / Logos](a)
+- [Menu / UI / Logos](menu--ui--logos)
 - [Characters](b)
 - [Levels / World Design](c)
 - [Miscellaneous](d)
