@@ -27,9 +27,14 @@ A 2D platformer where you [play as the "final boss"](z), the storyline's antagon
 - switch between the boss and their minions, smaller extra playable characters, mid-level
 - levels are different depending on whether the hero is present in them
 - Zelda-style upgrading and discovering new abilities to traverse levels
+
 -
 
 ## Blurb
 what would be the hypothetical description on the front of the game's steam page.
 
 _Play as the final boss in this action-packed platformer where the roles are reversed! Traverse levels and command your minions, intercept the hero mid-level, and become the most fearsome, vicious villain in the land!_
+
+-
+
+**[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
