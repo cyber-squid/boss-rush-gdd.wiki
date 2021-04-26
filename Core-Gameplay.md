@@ -1,7 +1,7 @@
 ---
-#### **Everything to do with the moment-to-moment gameplay, main gameplay loop and player interaction with major mechanics.**
+### **Everything to do with the moment-to-moment gameplay, main gameplay loop and player interaction with major mechanics.**
 -
-#### **Topics include:**
+### **Topics include:**
 
 - [General](#general)
 - [Movement, Controls and Physics](#movement-controls-and-physics)
