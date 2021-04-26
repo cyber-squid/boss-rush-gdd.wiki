@@ -10,6 +10,8 @@
 
 **This section specifically covers how powerups factor in to gameplay. See the [Core Gameplay](Core Gameplay) section for more details on gameplay in general.**
 
+**[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
+
 ---
 -
 
