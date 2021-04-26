@@ -1,7 +1,7 @@
 ---
-#### **This section covers level and map design and mechanics, the mechanic of the hero's appearances in levels, and level elements, as well as certain aspects of the boss lair.**
--
-#### **Topics include:**
+### **This section covers level and map design and mechanics, the mechanic of the hero's appearances in levels, and level elements, as well as certain aspects of the boss lair.**
+
+### **Topics include:**
 
 - [World Map and Navigation](a)
 - [Seeing the Hero in Other Levels](b)
@@ -13,18 +13,18 @@
 --- 
 -
 
-### World Map and Navigation
+## World Map and Navigation
 
 -
 
-### Seeing the Hero in Other Levels
+## Seeing the Hero in Other Levels
 
 -
 
-### Level Obstacles and Elements
+## Level Obstacles and Elements
 
 -
 
-### Using and Visiting the Lair
+## Using and Visiting the Lair
 
 -
