@@ -4,7 +4,7 @@
 - ["Tables Have Turned" Theme](a)
 - [Boss Battle & Gameplay Progression](b)
 
-**See the [Core Gameplay](Core Gameplay) section for more details on gameplay.**
+**See the [Core Gameplay](https://github.com/cyber-squid/boss-rush-gdd/wiki/Core-Gameplay) section for more details on gameplay.**
 
 --- 
 -
