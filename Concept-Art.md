@@ -25,6 +25,7 @@
 **Test**
 
 ![A Clefable](https://cdn2.bulbagarden.net/upload/1/1a/Spr_1g_036.png)
+![Another Clefable](https://imgur.com/ephS9nv)
 
 -
 
