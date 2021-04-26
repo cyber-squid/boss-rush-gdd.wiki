@@ -1,7 +1,7 @@
 ---
-#### **This section covers everything to do with the game's story, aesthetic and visual design, and character writing and interactions.**
--
-#### **Topics include:**
+### **This section covers everything to do with the game's story, aesthetic and visual design, and character writing and interactions.**
+
+### **Topics include:**
 
 - [Visual Design, Audio Cues](a)
 - [Story Overview and Progression](https://www.example.com)
@@ -10,18 +10,18 @@
 
 --- 
 -
-### Visual Design, Audio Cues
+## Visual Design, Audio Cues
 
 -
 
-### Story Overview and Progression
+## Story Overview and Progression
 
 -
 
-### Characters
+## Characters
 
 -
 
-### Dialogue and Character Interaction
+## Dialogue and Character Interaction
 
 -
