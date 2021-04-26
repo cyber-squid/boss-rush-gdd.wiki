@@ -24,8 +24,9 @@
 -
 
 ## Movement, Controls and Physics
-In terms of physics the boss controls somewhat slower and heavier than the average platforming character - enough to be noticeable, but not a nuisance to the player. He has a bit of momentum, enough to make a difference between a standing jump and a running jump, but also has a 
+Being a 2D platformer, the game follows the same basic control scheme of its genre and the same philosophies in designing player movement, though adjusted to the game's theming. The game features one main playable character and multiple side characters with similar control schemes. The specifics to the boss's (the main character's) physics and moveset can be found below, the minions (the side characters) are elaborated on in the [Minions][Minions page] section.
 
+Below follow the boss' controls. All minions retain the Move and Jump features, information on each minion's individual abilities and controls can be found on the [Minions][Minions page] page.
 #### **Basic Controls**
 - [Move](#Move)
 - [Jump](#Jump): Launches the boss up, then falls back to the ground in about ~2 seconds.
@@ -73,3 +74,5 @@ Most minions will have the same jump speed, slightly altered jump heights, and s
 -
 
 **[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
+
+[Minions page]: https://github.com/cyber-squid/boss-rush-gdd/wiki/Minions
