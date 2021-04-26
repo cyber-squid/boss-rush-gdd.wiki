@@ -4,7 +4,7 @@
 ### **Topics include:**
 
 - [How Powerups Function](#How-Powerups-Function)
-- [What Are Collectibles?](#What-Are-Collectibles?)
+- [What Are Collectibles?](#What-Are-Collectibles)
 - [All Powerups and Their Obtain Conditions](#All-Powerups-and-Their-Obtain-Conditions)
 - [All Collectibles and Where to Find Them](#All-Collectibles-and-Where-to-find-Them)
 
