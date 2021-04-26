@@ -12,7 +12,7 @@
 
 **See the [Minions](Minions) section for further details on each minion and their abilities.**
 
-**See the [Level and Game Progression](Level and Game Progression) section for more info on levels and related systems, and aspects of the boss lair.**
+**See the [Level and Game Progression](https://github.com/cyber-squid/boss-rush-gdd/wiki/Level-and-Game-Progression) section for more info on levels and related systems, and aspects of the boss lair.**
 
 --- 
 
