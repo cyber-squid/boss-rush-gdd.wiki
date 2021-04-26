@@ -4,11 +4,11 @@
 #### **Topics include:**
 
 - [General](#general)
-- [Movement, Controls and Physics](#movement,-controls-and-physics)
+- [Movement, Controls and Physics](#movement-controls-and-physics)
 - [Game Flow](#game-flow)
-- [What Do Minions and Powerups Do?](placeholder)
-- [Interacting With the Hero](placeholder)
-- [Boss Lair](placeholder)
+- [What Do Minions and Powerups Do?](#what-do-minions-and-powerups-do?)
+- [Interacting With the Hero](#interacting-with-the-hero)
+- [Boss Lair](#boss-lair)
 
 **See the [Minions](Minions) section for further details on each minion and their abilities.**
 
