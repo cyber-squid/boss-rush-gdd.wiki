@@ -20,7 +20,7 @@
 ![mainCharacs](https://drive.google.com/file/d/1tetEJpW6nFY79HAMs3TuAm4JmoIKidSR/view?usp=sharing  "Main Character rough sketches")
 
 **Minions**
-![minSketch1]()
+![minSketch1](https://dochub.com/s-albreiki-nix34d/P0B76b3K6NGWOlAKn2y1Gg/bossrushmcconcepts-jpg "Main Character rough sketches")
 
 -
 
