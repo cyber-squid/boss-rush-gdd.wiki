@@ -7,9 +7,9 @@
 - [Levels / World Design](#Levels--World-Design)
 - [Miscellaneous](#Miscellaneous)
 
-**Each section also includes subsections for particular topics. Check the relevant section to find links to subsections.**
+###### **Each section also includes subsections for particular topics. Check the relevant section to find links to subsections.**
 
-**[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
+###### **[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
 
 --- 
 -
