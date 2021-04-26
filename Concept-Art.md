@@ -1,6 +1,6 @@
 ---
-#### **This section is dedicated to compiling all concept art and designs made specifically for the game.**
-#### **This includes:**
+### **This section is dedicated to compiling all concept art and designs made specifically for the game.**
+### **This includes:**
 
 - [Menu / UI / Logos](a)
 - [Characters](b)
@@ -11,11 +11,11 @@
 
 --- 
 -
-### Menu / UI / Logos
+## Menu / UI / Logos
 
 -
 
-### Characters
+## Characters
 **Main Characters**
 ![mainCharacs](https://drive.google.com/file/d/1tetEJpW6nFY79HAMs3TuAm4JmoIKidSR/view?usp=sharing  "Main Character rough sketches")
 
@@ -24,10 +24,10 @@
 
 -
 
-### Levels / World Design
+## Levels / World Design
 
 -
 
-### Miscellaneous
+## Miscellaneous
 
 -
