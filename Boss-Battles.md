@@ -19,4 +19,4 @@
 
 -
 
-###### **[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
+**[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
