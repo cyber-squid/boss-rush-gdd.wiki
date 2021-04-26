@@ -3,7 +3,7 @@
 
 ### **Topics include:**
 
-- [Visual Design, Audio Cues](#Visual-Design,-Audio-Cues)
+- [Visual Design, Audio Cues](#Visual-Design-Audio-Cues)
 - [Animations](#animations)
 - [Story Overview and Progression](#Story-Overview-and-Progression)
 - [Characters](#Characters)
