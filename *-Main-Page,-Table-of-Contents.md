@@ -17,7 +17,7 @@ This is the main page of the game design document of _Boss Rush!_ You can naviga
 
 
 ### "What is Boss Rush?"
-_Boss Rush!_ is the title of the game I've conceptualised, for my course in analysing and understanding the world of game design, GIM110. This game was thought up with the idea of "this isn't how it's supposed to be" or "you're doing the genre wrong", and is intended to be a sort of study of the 2D platformer's genre conventions. Check the rest of the design document linked in the 
+_Boss Rush!_ is the title of the game I've conceptualised, for my course in analysing and understanding the world of game design, GIM110. This game was thought up with the idea of "this isn't how it's supposed to be" or "you're doing the genre wrong", and is intended to be a sort of study of the 2D platformer's genre conventions. Check the rest of the design document linked in the [table of contents](#table-of-contents) or in the page listing on the side to see more about the game. For an overview, see the [game description page][page 1]. 
 
 ### "Is this game in production?"
 No, it is not. At the moment it's just a concept. :)
