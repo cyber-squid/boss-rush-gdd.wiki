@@ -1,4 +1,4 @@
-# Welcome to The Boss Rush GDD / Wiki! 
+# Welcome! 
 This is the main page of the game design document of _Boss Rush!_ You can navigate to other pages with the links below, or see if you have any questions that can be answered below those. 
 
 ---
