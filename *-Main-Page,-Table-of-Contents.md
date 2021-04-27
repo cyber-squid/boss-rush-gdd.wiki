@@ -28,7 +28,7 @@ No, it is not. At the moment it's just a concept. :)
 [page 1]: https://github.com/cyber-squid/boss-rush-gdd/wiki/Game-Description-&-Marketing
 [page 2]: https://github.com/cyber-squid/boss-rush-gdd/wiki/Core-Gameplay
 [page 3]: https://github.com/cyber-squid/boss-rush-gdd/wiki/Minions
-[page 4]: https://github.com/cyber-squid/boss-rush-gdd/wiki/Collectibles-&-Powerups
+[page 4]: https://github.com/cyber-squid/boss-rush-gdd/wiki/Collectibles-and-Powerups
 [page 5]: https://github.com/cyber-squid/boss-rush-gdd/wiki/Story-and-Aesthetics
 [page 6]: https://github.com/cyber-squid/boss-rush-gdd/wiki/Levels-and-Game-Progression
 [page 7]: https://github.com/cyber-squid/boss-rush-gdd/wiki/Boss-Battles
