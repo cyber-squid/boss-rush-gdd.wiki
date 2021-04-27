@@ -35,7 +35,7 @@ A 2D platformer where you [play as the "final boss"](z), the storyline's antagon
 ## Blurb
 what would be the hypothetical description on the front of the game's steam page.
 
-_Play as the final boss in this action-packed platformer where the roles are reversed! Traverse levels and command your minions, intercept the hero mid-level, and become the most fearsome villain in the land!_
+_Play as the final boss in this action-packed platformer where the roles are reversed! Traverse levels and command your minions, intercept the hero mid-level, and build up your power to become the most fearsome villain in the land!_
 
 -
 
