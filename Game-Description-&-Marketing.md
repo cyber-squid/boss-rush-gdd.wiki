@@ -7,6 +7,8 @@
 - [High Concept](#high-concept)
 - [Notable / Unique Features](#notable--unique-features)
 - [Blurb](#blurb)
+
+###### **[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
 --- 
 
 ## Title and Genre
