@@ -11,6 +11,8 @@
 
 ###### **For more visual elements and descriptions, see the [Concept Art](https://github.com/cyber-squid/boss-rush-gdd/wiki/Concept-Art) section to see illustrations.**
 
+###### **[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
+
 --- 
 -
 ## Visual Design, Audio Cues
