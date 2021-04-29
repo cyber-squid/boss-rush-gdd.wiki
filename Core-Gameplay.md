@@ -21,7 +21,7 @@
 
 ## General
 
-The main gameplay loop 
+The main gameplay loop involves 
 
 -
 
@@ -61,6 +61,7 @@ Most minions will have the same jump speed, slightly altered jump heights, and s
 
 ## Game Flow
 
+The main gameplay loop consists of 10-minute platforming levels, which guide the player through them by
 -
 
 ## What Do Minions and Powerups Do?
