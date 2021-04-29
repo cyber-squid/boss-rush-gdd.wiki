@@ -7,6 +7,9 @@
 - [High Concept](#high-concept)
 - [Notable / Unique Features](#notable--unique-features)
 - [Blurb](#blurb)
+- [Target Audience](#target-audience)
+- [Platforms and Release](platforms-and-release)
+- [Market Competition](market-competition)
 
 ###### **[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
 --- 
@@ -36,6 +39,18 @@ A 2D platformer where you [play as the "final boss"](z), the storyline's antagon
 what would be the hypothetical description on the front of the game's steam page.
 
 _Play as the final boss in this action-packed platformer where the roles are reversed! Traverse levels and command your minions, intercept the hero mid-level, and build powers to become the most fearsome villain in the land!_
+
+-
+
+## Target Audience
+
+-
+
+## Platforms and Release
+
+-
+
+## Market Competition
 
 -
 
