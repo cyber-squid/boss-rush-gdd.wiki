@@ -65,7 +65,7 @@ Most minions will have the same jump speed, slightly altered jump heights, and s
 Moment-to-mmoment gameplay focuses on the following mechanics:
 - platforming gameplay and movement 
 
-The main gameplay loop consists of 10-minute platforming levels, which are full of obstacles that the boss may or may not be able to handle on his own (see the [section on levels]
+The main gameplay loop consists of 10-minute platforming levels, which are full of obstacles that the boss may or may not be able to handle on his own (see this [section on levels](https://github.com/cyber-squid/boss-rush-gdd/wiki/Levels-and-Game-Progression#level-obstacles-and-elements) for details on levels and obstacles).
 
 -
 
