@@ -51,7 +51,7 @@ The game is planned to release on PC, and be ported to current-gen consoles if w
 
 ## Market Competition
 
-The market for platformers on the whole is fairly free to breach, however the market for indie action platformers is quite saturated. In order to compete in the market, the game will need to stand out, which it'll be doing with its mechanics and theming - a platforming game where you play as the villain is a rarity, one where the mechanics are themed around this aspect (interacting with the hero, secondary playable characters) even more so. 
+The market for platformers on the whole is fairly free to breach, however the market for indie action platformers is quite saturated. In order to compete in the market, the game will need to stand out, which it'll be doing with its mechanics and theming - a platforming game where you play as the villain is a rarity, one where the mechanics are themed around this aspect (interacting with the hero, secondary playable characters) even more so. However the indie game market is still generally saturated with platformers and action platformers, so emphasizing and perfecting the mechanics of this game will be crucial for it to stand out and maintain any longevity.
 
 -
 
