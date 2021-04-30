@@ -61,7 +61,11 @@ Most minions will have the same jump speed, slightly altered jump heights, and s
 
 ## Game Flow
 
-The main gameplay loop consists of 10-minute platforming levels, which guide the player through them by
+Moment-to-mmoment gameplay focuses on the following mechanics:
+- platforming gameplay and movement 
+
+The main gameplay loop consists of 10-minute platforming levels, which are full of obstacles that the boss may or may not be able to handle on his own (see the [section on levels]
+
 -
 
 ## What Do Minions and Powerups Do?
