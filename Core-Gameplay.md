@@ -23,7 +23,7 @@
 
 The main gameplay loop involves 
 
--
+.
 
 ## Movement, Controls and Physics
 Being a 2D platformer, the game follows the same basic control scheme of its genre and the same philosophies in designing player movement, though adjusted to the game's theming. The game features one main playable character and multiple side characters with similar control schemes. The specifics to the boss's (the main character's) physics and moveset can be found below, the minions (the side characters) are elaborated on in the [Minions][Minions page] section.
@@ -51,35 +51,35 @@ The longer the jump button is held the longer the boss remains in the air; letti
 
 An illustration of the boss' jump:
 
--
+.
 
 ### **Physics & Game Feel**
 The controls of the game, being a platformer, are a key part of the game's overall feel. Its essential the game conveys the sense of playing as a large, heavy and powerful character, without going overboard and having sluggish-feeling controls or movement. Striking a balance in this aspect is crucial. Physics surrounding the boss should be somewhat heavier than the average platformer, and minions will emphasize this aspect as their physics more closely correlates with average platforming speed and physics. However, the difference should not be so exaggerated that the player consciously takes notice of the difference - this will break immersion. Rather, the difference should be subtle enough to communicate a difference with movement alone, without impacting the game flow to the length of feeling like a liability rather than a natural dynamic between the boss and minions. 
 
 Most minions will have the same jump speed, slightly altered jump heights, and slightly altered movement physics (different speed buildups and stopping speeds).
 
--
+.
 
 ## Game Flow
 
 Moment-to-mmoment gameplay focuses on the following mechanics:
 - platforming gameplay and movement 
 
-The main gameplay loop consists of 10-minute platforming levels, which are full of obstacles that the boss may or may not be able to handle on his own (see this [section on levels](https://github.com/cyber-squid/boss-rush-gdd/wiki/Levels-and-Game-Progression#level-obstacles-and-elements) for details on levels and obstacles).
+The main gameplay loop consists of 10-minute platforming levels, which are full of obstacles that the boss may or may not be able to handle on his own (see this [section on levels](https://github.com/cyber-squid/boss-rush-gdd/wiki/Levels-and-Game-Progression#level-obstacles-and-elements) for details on levels and obstacles). The player may be able to tackle obstacles with the boss's current abilities, 
 
--
+.
 
 ## What Do Minions and Powerups Do?
 
--
+.
 
 ## Interacting With the Hero
 
--
+.
 
 ## Boss Lair
 
--
+.
 
 **[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
 
