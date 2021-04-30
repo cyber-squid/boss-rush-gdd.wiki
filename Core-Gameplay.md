@@ -57,6 +57,7 @@ An illustration of the boss' jump:
 The controls of the game, being a platformer, are a key part of the game's overall feel. Its essential the game conveys the sense of playing as a large, heavy and powerful character, without going overboard and having sluggish-feeling controls or movement. Striking a balance in this aspect is crucial. Physics surrounding the boss should be somewhat heavier than the average platformer, and minions will emphasize this aspect as their physics more closely correlates with average platforming speed and physics. However, the difference should not be so exaggerated that the player consciously takes notice of the difference - this will break immersion. Rather, the difference should be subtle enough to communicate a difference with movement alone, without impacting the game flow to the length of feeling like a liability rather than a natural dynamic between the boss and minions. 
 
 Most minions will have the same jump speed, slightly altered jump heights, and slightly altered movement physics (different speed buildups and stopping speeds).
+
 -
 
 ## Game Flow
