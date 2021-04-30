@@ -30,7 +30,7 @@ A 2D platformer where you [play as the "final boss"](https://github.com/cyber-sq
 - play the game from left to right
 - switch between the boss and their minions, smaller extra playable characters, mid-level
 - levels are different depending on whether the hero is present in them
-- locate and intercept the hero in the world
+- locate and waylay the hero in the world
 - Zelda-style upgrading and discovering new abilities to traverse levels
 
 .
