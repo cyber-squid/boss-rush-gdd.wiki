@@ -7,15 +7,14 @@
 - [High Concept](#high-concept)
 - [Notable / Unique Features](#notable--unique-features)
 - [Blurb](#blurb)
-- [Target Audience](#target-audience)
-- [Platforms and Release](platforms-and-release)
+- [Target Audience, Platforms and Release](#target-audience-platforms-and-release)
 - [Market Competition](market-competition)
 
 ###### **[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
 --- 
 
 ## Title and Genre
-_Boss Rush!_ is a 2D action-platformer with adventure and puzzle elements, which plays with the conventions of the platformer genre, and bases itself off the concept of switching the player role from the traditional smaller protagonist to the larger, more powerful antagonist. Being that this is an inversion of the traditional dynamic between the player's role and the final boss (the ultimate obstacle of most platformers), the game bills itself on "playing as the final boss", and themes itself round this aspect. 
+_Boss Rush!_ is a 2D indie action-platformer with adventure and puzzle elements, which plays with the conventions of the platformer genre, and bases itself off the concept of switching the player role from the traditional smaller protagonist to the larger, more powerful antagonist. Being that this is an inversion of the traditional dynamic between the player's role and the final boss (the ultimate obstacle of most platformers), the game bills itself on "playing as the final boss", and themes itself round this aspect. 
 
 The game's action elements include side characters which the player can switch control with mid-level, along with various character upgrades the player can find over the course of the game which provide new skills and mechanics to the player. Story and tone also play a minor but not unimportant role in the game, with themes of perspective and morality delivered in a lighthearted tone.
 
@@ -42,15 +41,17 @@ _Play as the final boss in this action-packed platformer where the roles are rev
 
 -
 
-## Target Audience
+## Target Audience, Platforms and Release
 
--
+The game's main intended audiences are platforming and action enthusiasts, and players who enjoy colorful, charming and charming games. It's not limited to any one age demographic, but leans towards younger audiences. The game is semi-casual, with some demand in skill but not intense in its difficulty, so it mostly veers to casual audiences. 
 
-## Platforms and Release
+The game is planned to release on PC, and be ported to current-gen consoles if well-received enough, beginning with the Nintendo Switch. The price of the game is not final, but for the moment, it is priced at $15, and it will not feature any mircotransactions, though the game may receive paid DLC extras such as new extra campaigns in addition to the new game (which will be designed and developed only after the initial base game is complete). Taking the scope and completion of the game into consideration, it is important that the price fairly reflects the amount of content in the game, not to mention quality, so pricing is subject to change, however monestisation methods are decided and final.
 
 -
 
 ## Market Competition
+
+The market for platformers on the whole is fairly free to breach, however the market for indie action platformers is quite saturated. In order to compete in the market, the game will need to stand out, which it'll be doing with its mechanics and theming - a platforming game where you play as the villain is a rarity, one where the mechanics are themed around this aspect (interacting with the hero, secondary playable characters) even more so. 
 
 -
 
