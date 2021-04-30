@@ -23,7 +23,7 @@ The game's action elements include side characters which the player can switch c
 ## High Concept
 A 2D platformer where you [play as the "final boss"](z), the storyline's antagonist and a large, lumbering character. The game plays from right to left, starting in the boss lair and ending at the protagonist's homeland. The player can switch between the main character and [minions](w) (extra playable characters) within levels, each with their own movesets and utility. On the level select screen, the player can see [which level the hero](b), their rival, is currently in, and levels play out differently depending on whether the hero is present or not, with the former being chase or battle sequences involving the player and the latter being regular platformer levels. The player can discover minions, [power-ups](b) and new [abilities](c), and manage and upgrade them [in their base](d).
 
--
+.
 
 ## Notable / Unique Features
 - play as the final boss, tracking down the hero
@@ -32,14 +32,14 @@ A 2D platformer where you [play as the "final boss"](z), the storyline's antagon
 - levels are different depending on whether the hero is present in them
 - Zelda-style upgrading and discovering new abilities to traverse levels
 
--
+.
 
 ## Blurb
 what would be the hypothetical description on the front of the game's steam page.
 
 _Play as the final boss in this action-packed platformer where the roles are reversed! Traverse levels and command your minions, intercept the hero mid-level, and build powers to become the most fearsome villain in the land!_
 
--
+.
 
 ## Target Audience, Platforms and Release
 
@@ -47,12 +47,12 @@ The game's main intended audiences are platforming and action enthusiasts, and p
 
 The game is planned to release on PC, and be ported to current-gen consoles if well-received enough, beginning with the Nintendo Switch. The price of the game is not final, but for the moment, it is priced at $15, and it will not feature any mircotransactions, though the game may receive paid DLC extras such as new extra campaigns in addition to the new game (which will be designed and developed only after the initial base game is complete). Taking the scope and completion of the game into consideration, it is important that the price fairly reflects the amount of content in the game, not to mention quality, so pricing is subject to change, however monestisation methods are decided and final.
 
--
+.
 
 ## Market Competition
 
 The market for platformers on the whole is fairly free to breach, however the market for indie action platformers is quite saturated. In order to compete in the market, the game will need to stand out, which it'll be doing with its mechanics and theming - a platforming game where you play as the villain is a rarity, one where the mechanics are themed around this aspect (interacting with the hero, secondary playable characters) even more so. However the indie game market is still generally saturated with platformers and action platformers, so emphasizing and perfecting the mechanics of this game will be crucial for it to stand out and maintain any longevity.
 
--
+.
 
 **[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
