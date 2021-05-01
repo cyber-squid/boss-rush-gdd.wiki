@@ -67,10 +67,14 @@ Most minions will have the same jump speed, slightly altered jump heights, and s
 
 ## Game Flow
 
-The main gameplay loop focuses on the player traversing 10-minute platforming levels, which are full of obstacles of various types that the boss may or may not be able to handle on his own (see this [section on levels](https://github.com/cyber-squid/boss-rush-gdd/wiki/Levels-and-Game-Progression#level-obstacles-and-elements) for details on levels and obstacles). Some obstacles are inert, and some are actively dangerous, mainly enemies. The average level is a semi-linear sidescrolling obstacle course with branching side-areas, where collectibles, health restoring items, and points can be found. The size of these side-areas can range from nooks and crannies with extra items, to minutes-long detours leading to hidden collectibles and special items. The player may be able to tackle obstacles with the boss's current abilities, or be able to switch to the appropriate [minion](#what-do-minions-do) for the task. 
+The main gameplay loop focuses on the player traversing 10-minute platforming levels, which are full of obstacles of various types that the boss may or may not be able to handle on his own (see this [section on levels](https://github.com/cyber-squid/boss-rush-gdd/wiki/Levels-and-Game-Progression#level-obstacles-and-elements) for details on levels and obstacles). Some obstacles are inert, and some are actively dangerous, mainly enemies. The average level is a semi-linear sidescrolling obstacle course with branching side-areas, where collectibles, [health restoring items][level collecs], and [points][level collecs] can be found. The size of these side-areas can range from nooks and crannies with extra items, to minutes-long detours leading to hidden collectibles and special items. The player may be able to tackle obstacles with the boss's current abilities, or be able to switch to the appropriate [minion](#what-do-minions-do) for the task. 
 
+Along with this is the system of the [hero appearing in-level](#interacting-with-the-hero) - whenever the player is taken to the [world map](), they can see all available levels in the world section they are currently in, with the hero sometimes appearing as an icon highlight on one level. The player has the choice of either selecting the level featuring the hero or selecting another level in this case. The latter will lead to the level playing out as normal, the former will lead to a version of the level where the hero appears at a predetermined midway point in the level, whereupon encountering them the objective switches from reaching the end of the level to chasing the hero. To facilitate this most major obstacles are temporarily removed from the level at this point, so the player can easily run through the stage and maintain momentum. 
 
-The moment-to-moment gameplay involves 
+The moment-to-moment gameplay with this core loop involves the player making their way through the level 
+
+Along with the main gameplay of 
+
 .
 
 ## What Do Minions Do?
@@ -87,4 +91,6 @@ The moment-to-moment gameplay involves
 
 **[Click here](https://github.com/cyber-squid/boss-rush-gdd/wiki/*-Main-Page,-Table-of-Contents) to return to the main page.**
 
+
+[level collecs]: https://github.com/cyber-squid/boss-rush-gdd/wiki/Collectibles-and-Abilities#in-level-collectibles
 [Minions page]: https://github.com/cyber-squid/boss-rush-gdd/wiki/Minions
