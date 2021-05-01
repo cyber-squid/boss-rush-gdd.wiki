@@ -67,7 +67,7 @@ Most minions will have the same jump speed, slightly altered jump heights, and s
 
 ## Game Flow
 
-The main gameplay loop consists of the player traversing 10-minute platforming levels, which are full of obstacles that the boss may or may not be able to handle on his own (see this [section on levels](https://github.com/cyber-squid/boss-rush-gdd/wiki/Levels-and-Game-Progression#level-obstacles-and-elements) for details on levels and obstacles). The player may be able to tackle obstacles with the boss's current abilities, or be able to switch to the appropriate minion for the task. Each level is semi-linear with branching side-areas, where collectibles, health restoring items, and points can be found. 
+The main gameplay loop consists of the player traversing 10-minute platforming levels, which are full of obstacles of various types that the boss may or may not be able to handle on his own (see this [section on levels](https://github.com/cyber-squid/boss-rush-gdd/wiki/Levels-and-Game-Progression#level-obstacles-and-elements) for details on levels and obstacles). Some obstacles are inert, and some are actively dangerous, mainly enemies. The average level is a semi-linear sidescrolling obstacle course with branching side-areas, where collectibles, health restoring items, and points can be found. The size of these side-areas can range from nooks and crannies with extra items, to minutes-long detours leading to hidden collectibles and special items. The player may be able to tackle obstacles with the boss's current abilities, or be able to switch to the appropriate [minion](#what-do-minions-do) for the task.
 
 .
 
