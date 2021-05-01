@@ -30,6 +30,9 @@
 
 ## In-Level Collectibles
 
+- *Health Pickups:* 
+- *Shards:* the generic "coins" of the game, scattered around levels. Their primary purpose is leading the player's eye through the level, but the 
+
 .
 
 ## All Abilities and Their Obtain Conditions
