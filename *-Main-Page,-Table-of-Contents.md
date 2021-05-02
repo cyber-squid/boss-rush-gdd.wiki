@@ -13,6 +13,7 @@ This is the main page of the game design document of _Boss Rush!_ You can naviga
 
 ----
 
+[*logo](*https://i.imgur.com/8QYJU4I.jpg)
 -
 
 
