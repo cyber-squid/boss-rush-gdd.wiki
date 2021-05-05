@@ -22,7 +22,7 @@ _Boss Rush!_ is the title of the game I've conceptualised, for my course in anal
 
 ### "Is this game in production?"
 No, it is not. At the moment it's just a concept. :)
-[Check here for more info.](placeholder page)
+[Check here for more info.](placeholder-page)
 
 
 [page 1]: https://github.com/cyber-squid/boss-rush-gdd/wiki/Game-Description-&-Marketing
